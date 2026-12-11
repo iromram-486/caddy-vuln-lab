@@ -1,0 +1,4 @@
+app.dockerizando.es {
+	respond /health "OK" 200
+	respond "Caddy funcionando en https://app.dockerizando.es" 200
+}
